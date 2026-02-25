@@ -1,0 +1,26 @@
+.containt-form{
+      width: 500px;
+      height: 600px;
+      background-color: lightgrey;
+      display: flex;
+      justify-content: center;
+      align-items: center;
+      border: solid 2px lightgray;
+      box-shadow: 10px 0 10px;
+      margin-top: 30px;
+
+       
+    }
+    .containt-form input{
+        gap: 10px;
+        margin: 10px;
+        padding: 4px;
+
+    }
+    .btn1{
+        background-color: yellow;
+        color: black;
+        padding: 10px;
+        border-radius: 10px;
+    }
+   
